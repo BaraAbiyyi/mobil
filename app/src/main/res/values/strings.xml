@@ -1,0 +1,65 @@
+<resources>
+    <string name="app_name">Mobil Rental</string>
+    
+    <!-- Auth -->
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="name">Name</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    <string name="dont_have_account">Don\'t have an account? Register</string>
+    
+    <!-- Dashboard -->
+    <string name="home">Home</string>
+    <string name="orders">Orders</string>
+    <string name="history">History</string>
+    <string name="profile">Profile</string>
+    
+    <!-- Car -->
+    <string name="cars">Cars</string>
+    <string name="add_car">Add Car</string>
+    <string name="edit_car">Edit Car</string>
+    <string name="car_name">Car Name</string>
+    <string name="car_type">Car Type</string>
+    <string name="price">Price</string>
+    <string name="description">Description</string>
+    <string name="upload_image">Upload Image</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="rent_now">Rent Now</string>
+    <string name="rent_date">Rent Date</string>
+    <string name="return_date">Return Date</string>
+    <string name="total_price">Total Price</string>
+    <string name="status">Status</string>
+    <string name="pay_now">Bayar Sekarang</string>
+    <string name="approve_order">Setujui</string>
+    <string name="delete_order_admin">Hapus Order</string>
+    <string name="cancel_order">Cancel Order</string>
+    <string name="order_processing_message">Pesanan sedang diproses</string>
+    <string name="order_approved_message">Pesanan telah disetujui</string>
+    <string name="order_payment_success">Pembayaran berhasil! Pesanan sedang diproses.</string>
+    <string name="order_waiting_payment_admin">Menunggu pembayaran dari pengguna.</string>
+    <string name="waiting_payment_action">Menunggu Pembayaran</string>
+    <string name="order_completed_message">Pesanan selesai. Terima kasih telah menggunakan layanan kami.</string>
+    
+    <!-- Messages -->
+    <string name="login_success">Login successful</string>
+    <string name="register_success">Registration successful</string>
+    <string name="logout">Logout</string>
+    <string name="logout_success">Logged out successfully</string>
+    <string name="error">Error</string>
+    <string name="please_fill_all_fields">Please fill all fields</string>
+    <string name="password_mismatch">Passwords do not match</string>
+    <string name="car_added">Car added successfully</string>
+    <string name="car_updated">Car updated successfully</string>
+    <string name="car_deleted">Car deleted successfully</string>
+    <string name="order_placed">Order placed successfully</string>
+    <string name="order_updated">Order updated successfully</string>
+    
+    <!-- Status -->
+    <string name="pending">Pending</string>
+    <string name="approved">Approved</string>
+    <string name="completed">Completed</string>
+</resources>

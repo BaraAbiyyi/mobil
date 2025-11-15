@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors - Modern Blue (same for dark mode, but lighter) -->
+    <color name="primary">#60A5FA</color>
+    <color name="primary_dark">#3B82F6</color>
+    <color name="primary_light">#93C5FD</color>
+    <color name="on_primary">#1E3A8A</color>
+    
+    <!-- Secondary Colors - Modern Emerald -->
+    <color name="secondary">#34D399</color>
+    <color name="secondary_dark">#10B981</color>
+    <color name="secondary_light">#6EE7B7</color>
+    <color name="on_secondary">#064E3B</color>
+    
+    <!-- Background Colors - Dark Mode -->
+    <color name="background">#0F172A</color>
+    <color name="on_background">#F1F5F9</color>
+    <color name="surface">#1E293B</color>
+    <color name="on_surface">#F1F5F9</color>
+    <color name="surface_variant">#334155</color>
+    <color name="on_surface_variant">#CBD5E1</color>
+    
+    <!-- Text Colors - Dark Mode -->
+    <color name="text_primary">#F1F5F9</color>
+    <color name="text_secondary">#CBD5E1</color>
+    <color name="text_tertiary">#94A3B8</color>
+    <color name="text_disabled">#64748B</color>
+    
+    <!-- Accent Colors -->
+    <color name="accent">#FBBF24</color>
+    <color name="accent_light">#FCD34D</color>
+    <color name="on_accent">#78350F</color>
+    
+    <!-- Status Colors -->
+    <color name="error">#F87171</color>
+    <color name="error_light">#FCA5A5</color>
+    <color name="on_error">#7F1D1D</color>
+    <color name="success">#34D399</color>
+    <color name="success_light">#6EE7B7</color>
+    <color name="warning">#FBBF24</color>
+    <color name="info">#60A5FA</color>
+    
+    <!-- Common Colors -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="gray">#94A3B8</color>
+    <color name="light_gray">#475569</color>
+    <color name="divider">#334155</color>
+    <color name="outline">#475569</color>
+    <color name="outline_variant">#334155</color>
+    
+    <!-- Gradient Colors -->
+    <color name="gradient_start">#60A5FA</color>
+    <color name="gradient_end">#34D399</color>
+    <color name="gradient_secondary_start">#34D399</color>
+    <color name="gradient_secondary_end">#6EE7B7</color>
+    
+    <!-- Card & Elevation -->
+    <color name="card_background">#1E293B</color>
+    <color name="card_elevation">#0F172A</color>
+    
+    <!-- Input Fields -->
+    <color name="input_background">#1E293B</color>
+    <color name="input_border">#475569</color>
+    <color name="input_border_focused">#60A5FA</color>
+    
+    <!-- Legacy Colors (for compatibility) -->
+    <color name="purple_200">#93C5FD</color>
+    <color name="purple_500">#60A5FA</color>
+    <color name="purple_700">#3B82F6</color>
+    <color name="teal_200">#5EEAD4</color>
+    <color name="teal_700">#14B8A6</color>
+    <color name="red">#F87171</color>
+</resources>
+
